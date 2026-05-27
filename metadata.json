@@ -1,0 +1,6 @@
+{
+  "name": "Data Hub - Tích hợp Dữ liệu",
+  "description": "Quản lý kết nối API, đồng bộ SCADA, hệ thống ngoại vi và nhập liệu KPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
